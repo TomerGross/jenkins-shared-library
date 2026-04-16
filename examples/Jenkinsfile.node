@@ -1,0 +1,18 @@
+@Library('jenkins-shared-library@main') _
+
+nodePipeline(
+    appName         : 'my-service',
+    nodeVersion     : '20',
+    imageName       : 'my-org/my-service',
+    dockerRegistry  : 'ghcr.io',
+    enableDocker    : true,
+    enableDeploy    : true,
+    enableSonar     : true,
+    enableTagging   : true,
+    slackChannel    : '#my-team-ci',
+    helmRelease     : 'my-service',
+    helmChart       : 'charts/my-service',
+    environment     : 'staging',
+    namespace       : 'staging',
+    publishBranches : ['main', 'develop']
+)

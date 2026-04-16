@@ -1,0 +1,21 @@
+# Default values — override any of these in your Jenkinsfile config map
+nodeVersion: '20'
+javaVersion: '21'
+timeoutMinutes: 30
+enableLint: true
+enableTests: true
+enableSonar: false
+enableSecurityScan: true
+enableDocker: false
+enableDeploy: false
+enableTagging: false
+publishArtifact: false
+pushLatest: true
+sonarQualityGate: true
+npmAuditLevel: 'high'
+trivySeverity: 'HIGH,CRITICAL'
+trivyFailOnCritical: false
+slackChannel: '#ci-builds'
+releaseBranchPattern: '^(main|master)$'
+helmTimeout: '5m'
+versionBump: 'patch'
